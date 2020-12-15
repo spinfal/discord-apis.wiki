@@ -9,6 +9,7 @@ https://discordapp.com/api/v8/users (get)
 - https://discordapp.com/api/v8/users/`userID` (get)
 - https://discordapp.com/api/v8/users/@me/settings (get, patch)
 - https://discordapp.com/api/v8/users/@me/guilds (get)
+- https://discord.com/api/v8/users/@me/sticker-packs
 
 https://discord.com/api/v8/users/@me/relationships (get, put, delete)
 - https://discord.com/api/v6/users/@me/relationships/`userID` (get)
@@ -24,5 +25,4 @@ https://discord.com/api/v8/hypesquad/online (post)
 
 <hr>
 
-<sub>to see headers/data for each one, click <a href="./params">here</a></sub><br>
 <sub>as time goes on, more information  will be added</sub>
