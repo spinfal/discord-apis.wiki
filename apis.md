@@ -28,6 +28,8 @@ https://discordapp.com/api/v8/report (post)
 
 https://discord.com/api/v8/hypesquad/online (post)
 
+https://discordapp.com/gifts/`giftCode` (not necessarily an api /shrug)
+
 https://discordapp.com/api/webhooks (webhooks, nothing fancy here)
 - https://discord.com/api/webhooks/000000000000000000/charactersHereIsTheToken
 
