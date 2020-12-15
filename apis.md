@@ -24,5 +24,5 @@ https://discord.com/api/v8/hypesquad/online (post)
 
 <hr>
 
-<sub>to see headers/data for each one, click <a href="./params">here</a>
+<sub>to see headers/data for each one, click <a href="./params">here</a></sub><br>
 <sub>as time goes on, more information  will be added</sub>
