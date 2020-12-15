@@ -16,8 +16,8 @@ MARKETING_ENDPOINT: \'//discord.com\',\n<br>
 BRAINTREE_KEY: \'production_5st77rrc_49pp2rp4phym7387\',\n<br>
 STRIPE_KEY: \'pk_live_CUQtlpQUF0vufWpnpUmQvcdi\',\n<br>
 <hr>
-NETWORKING_ENDPOINT: \'//router.discordapp.net\',\n <sub><a href="view-source:https://router.discordapp.net" target="_blank">open</a></sub><br>
-RTC_LATENCY_ENDPOINT: \'//latency.discord.media/rtc\',\n<a href="view-source:https://latency.discord.media/rtc" target="_blank">open</a></sub><br>
+NETWORKING_ENDPOINT: \'//router.discordapp.net\',\n <sub>[view-source:https://router.discordapp.net](open)</sub><br>
+RTC_LATENCY_ENDPOINT: \'//latency.discord.media/rtc\',\n <sub>[view-source:https://latency.discord.media/rtc](open)</sub><br>
 <hr>
 PROJECT_ENV: \'production\',\n<br>
 REMOTE_AUTH_ENDPOINT: \'//remote-auth-gateway.discord.gg\',\n<br>
