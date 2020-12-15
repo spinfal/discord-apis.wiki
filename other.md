@@ -1,3 +1,5 @@
+<a href="https://waa.ai/discord-uris">more uris found by rezizt</a>
+<hr>
 window.GLOBAL_ENV = {\n<br>
 API_ENDPOINT: \'//discord.com/api\',\n<br>
 WEBAPP_ENDPOINT: \'//discord.com\',\n<br>
