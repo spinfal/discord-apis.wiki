@@ -7,6 +7,8 @@ common header: `{'Authorization': token}`<br>
 https://discordapp.com/api/v8/users (get)
 - https://discordapp.com/api/v8/users/`userID` (get)
 - https://discordapp.com/api/v8/users/@me/settings (get, patch)
+- https://discordapp.com/api/v8/users/@me/applications (get, ?)
+- https://discordapp.com/api/v8/users/@me/experiments (get, ?)
 - https://discordapp.com/api/v8/users/@me/guilds (get)
 - https://discord.com/api/v8/users/@me/sticker-packs (get)
 - https://discordapp.com/api/v8/users/@me/connections (get, put)
