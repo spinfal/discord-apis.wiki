@@ -18,7 +18,9 @@ https://discordapp.com/api/v8/users (get)
 - https://discord.com/api/v8/users/@me/relationships (get)
   - https://discord.com/api/v8/users/@me/relationships/`userID` (get, put, delete)
 
-https://discordapp.com/api/v8/auth/register
+https://discordapp.com/api/v8/auth
+- https://discordapp.com/api/v8/auth/register (post)
+- https://discordapp.com/api/v8/auth/verify/resend (post)
 
 https://discord.com/api/v8/invites (get)
 - https://discord.com/api/v8/invites/`serverID` (get, post)
