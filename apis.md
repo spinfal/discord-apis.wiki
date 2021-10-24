@@ -5,7 +5,7 @@ common header: `{'Authorization': token}`<br>
 <hr>
 
 https://discordapp.com/api/v9/users (get)
-- https://discordapp.com/api/v9/users/`userID` (get)
+- https://discordapp.com/api/v9/users/<code>userid</code> (get)
 - https://discordapp.com/api/v9/users/@me/settings (get, patch)
 - https://discordapp.com/api/v9/users/@me/applications (get, ?)
 - https://discordapp.com/api/v9/users/@me/experiments (get, ?)
@@ -16,28 +16,28 @@ https://discordapp.com/api/v9/users (get)
   - https://discordapp.com/api/v9/users/@me/connections/battlenet
   - https://discordapp.com/api/v9/users/@me/connections/lol
 - https://discord.com/api/v9/users/@me/relationships (get)
-  - https://discord.com/api/v9/users/@me/relationships/`userID` (get, put, delete)
+  - https://discord.com/api/v9/users/@me/relationships/<code>userid</code> (get, put, delete)
 
 https://discordapp.com/api/v9/auth
 - https://discordapp.com/api/v9/auth/register (post)
 - https://discordapp.com/api/v9/auth/verify/resend (post)
 
 https://discord.com/api/v9/invites (get)
-- https://discord.com/api/v9/invites/`serverID` (get, post)
-- https://discord.com/api/v9/channels/`serverID`/invites (get, post)
+- https://discord.com/api/v9/invites/<code>serverid</code> (get, post)
+- https://discord.com/api/v9/channels/<code>serverid</code>/invites (get, post)
 
 https://discordapp.com/api/v9/channels (get)
-- https://discordapp.com/api/v9/channels/`serverID`/messages (get, post)
-- https://discordapp.com/api/v9/channels/`channelID`/typing
+- https://discordapp.com/api/v9/channels/<code>serverid</code>/messages (get, post)
+- https://discordapp.com/api/v9/channels/<code>serverid</code>/typing
 
 https://discordapp.com/api/v9/report (post)
 
 https://discord.com/api/v9/hypesquad/online (post)
 
-https://discordapp.com/gifts/`giftCode` (not necessarily an api /shrug)
+https://discordapp.com/gifts/<code>giftCode</code> (not necessarily an api /shrug)
 
 https://discordapp.com/api/webhooks (webhooks, nothing fancy here)
-- https://discord.com/api/webhooks/000000000000000000/charactersHereIsTheToken
+- https://discord.com/api/webhooks/000000000000000000/thisIsTheToken
 
 <hr>
 
