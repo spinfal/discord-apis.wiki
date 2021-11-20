@@ -29,7 +29,7 @@ https://discord.com/api/v9/invites (get)
 https://discordapp.com/api/v9/channels (get)
 - https://discordapp.com/api/v9/channels/<code>serverid</code>/messages (get, post)
 - https://discordapp.com/api/v9/channels/<code>serverid</code>/typing
-- https://discord.com/api/v9/channels/<code>serverid</code>/call/stop-ringing (post)
+- https://discord.com/api/v9/channels/<code>channel-id</code>/call/stop-ringing (post)
 
 https://discordapp.com/api/v9/report (post)
 
