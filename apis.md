@@ -1,4 +1,4 @@
-most (basically none) of these were not found by me<br>
+most (basically all) of these were not found by me<br>
 api: https://discordapp.com/api<br>
 current version: /v9/<br>
 common header: `{'Authorization': token}`<br>
