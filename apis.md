@@ -11,10 +11,17 @@ https://discordapp.com/api/v9/users (get)
 - https://discordapp.com/api/v9/users/@me/experiments (get, ?)
 - https://discordapp.com/api/v9/users/@me/guilds (get)
 - https://discord.com/api/v9/users/@me/sticker-packs (get)
-- https://discordapp.com/api/v9/users/@me/connections (get, put)
-  - https://discordapp.com/api/v9/users/@me/connections/skype
-  - https://discordapp.com/api/v9/users/@me/connections/battlenet
-  - https://discordapp.com/api/v9/users/@me/connections/lol
+- https://discord.com/api/v9/connections (get, put)
+  - https://discord.com/api/v9/connections/playstation/authorize
+  - https://discord.com/api/v9/connections/battlenet/authorize
+  - https://discord.com/api/v9/connections/github/authorize
+  - https://discord.com/api/v9/connections/reddit/authorize
+  - https://discord.com/api/v9/connections/spotify/authorize
+  - https://discord.com/api/v9/connections/steam/authorize
+  - https://discord.com/api/v9/connections/twitch/authorize
+  - https://discord.com/api/v9/connections/twitter/authorize
+  - https://discord.com/api/v9/connections/xbox/authorize
+  - https://discord.com/api/v9/connections/youtube/authorize
 - https://discord.com/api/v9/users/@me/relationships (get)
   - https://discord.com/api/v9/users/@me/relationships/<code>userid</code> (get, put, delete)
 
