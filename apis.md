@@ -25,6 +25,10 @@ https://discordapp.com/api/v9/users (get)
 - https://discord.com/api/v9/users/@me/relationships (get)
   - https://discord.com/api/v9/users/@me/relationships/<code>userid</code> (get, put, delete)
 
+https://discord.com/api/v9/application-directory (?)
+- https://discord.com/api/v9/application-directory/applications (get, ?)
+- https://discord.com/api/v9/application-directory/applications/recommended?guild_id=000000000000000000 (get)
+
 https://discordapp.com/api/v9/auth
 - https://discordapp.com/api/v9/auth/register (post)
 - https://discordapp.com/api/v9/auth/verify/resend (post)
