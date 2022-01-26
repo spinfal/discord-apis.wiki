@@ -27,6 +27,7 @@ https://discordapp.com/api/v9/users (get)
 
 https://discord.com/api/v9/guilds (?)
 - https://discord.com/api/v9/guilds/788198098714886176 (?)
+- https://discord.com/api/v9/guilds/727605653668888649/top-messages (get, ?)
 - https://discord.com/api/v9/guilds/788198098714886176/soundboard-sounds (get, post, patch)
 
 
