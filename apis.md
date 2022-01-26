@@ -31,6 +31,7 @@ https://discord.com/api/v9/guilds (?)
 
 
 https://discord.com/api/v9/application-directory (?)
+- https://discord.com/api/v9/application-directory/categories (get, ?)
 - https://discord.com/api/v9/application-directory/applications (get, ?)
 - https://discord.com/api/v9/application-directory/applications/recommended?guild_id=788198098714886176 (get)
 
