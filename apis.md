@@ -25,6 +25,11 @@ https://discordapp.com/api/v9/users (get)
 - https://discord.com/api/v9/users/@me/relationships (get)
   - https://discord.com/api/v9/users/@me/relationships/<code>userid</code> (get, put, delete)
 
+https://discord.com/api/v9/guilds (?)
+- https://discord.com/api/v9/guilds/788198098714886176 (?)
+- https://discord.com/api/v9/guilds/788198098714886176/soundboard-sounds (get, post, patch)
+
+
 https://discord.com/api/v9/application-directory (?)
 - https://discord.com/api/v9/application-directory/applications (get, ?)
 - https://discord.com/api/v9/application-directory/applications/recommended?guild_id=000000000000000000 (get)
