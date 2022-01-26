@@ -32,7 +32,7 @@ https://discord.com/api/v9/guilds (?)
 
 https://discord.com/api/v9/application-directory (?)
 - https://discord.com/api/v9/application-directory/applications (get, ?)
-- https://discord.com/api/v9/application-directory/applications/recommended?guild_id=000000000000000000 (get)
+- https://discord.com/api/v9/application-directory/applications/recommended?guild_id=788198098714886176 (get)
 
 https://discordapp.com/api/v9/auth
 - https://discordapp.com/api/v9/auth/register (post)
