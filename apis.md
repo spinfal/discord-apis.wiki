@@ -29,6 +29,8 @@ https://discord.com/api/v9/guilds (?)
 - https://discord.com/api/v9/guilds/788198098714886176 (?)
 - https://discord.com/api/v9/guilds/727605653668888649/top-messages (get, ?)
 - https://discord.com/api/v9/guilds/788198098714886176/soundboard-sounds (get, post, patch)
+- https://discord.com/api/v9/guilds/788198098714886176/auto-moderation (?)
+  - https://discord.com/api/v9/guilds/788198098714886176/auto-moderation/rules (get, post, patch)
 
 
 https://discord.com/api/v9/application-directory (?)
