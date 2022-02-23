@@ -4,6 +4,8 @@ current version: /v9/<br>
 common header: `{'Authorization': token}`<br>
 <hr>
 
+https://discord.com/channels/@favorites/<code>channelid</code> (get, ?)
+
 https://discordapp.com/api/v9/users (get)
 - https://discordapp.com/api/v9/users/<code>userid</code> (get)
 - https://discordapp.com/api/v9/users/@me/settings (get, patch)
